@@ -1,0 +1,17 @@
+packageExtensions:
+  "zksync-ethers@*":
+    dependencies:
+      "@ethersproject/abstract-signer": "*"
+      "@ethersproject/abstract-provider": "*"
+      "@ethersproject/bignumber": "*"
+      "@ethersproject/bytes": "*"
+      "@ethersproject/constants": "*"
+      "@ethersproject/contracts": "*"
+      "@ethersproject/hash": "*"
+      "@ethersproject/logger": "*"
+      "@ethersproject/properties": "*"
+      "@ethersproject/providers": "*"
+      "@ethersproject/transactions": "*"
+      "@ethersproject/web": "*"
+      "@ethersproject/wallet": "*"
+nodeLinker: node-modules
