@@ -27,3 +27,8 @@ git push origin main
 
 git push origin main --force //replaces remote repo
 git status
+
+---- second commit
+git add .
+git commit -m 'gitcommands added'
+git push origin main
