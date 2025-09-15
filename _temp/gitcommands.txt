@@ -1,0 +1,29 @@
+git init -b main
+git status
+git add .
+git status
+git commit -m 'initial commit'
+git config --global user.email "vahid.abolhassani2@gmail.com"
+git config --global user.name "Vahid Abolhassani"
+git commit -m 'initial commit'
+git status
+git remote add origin https://github.com/vahidabolhassani2/hardhat-fund-me
+git remote -v
+
+## get personal token from github/settings/developper<>
+
+git push origin main
+*answer: error .....
+git branch
+*answer: master
+git branch -M main
+
+git push origin main
+*answer: failed -- local and repo mismatch
+git fetch origin
+git pull origin main
+git push origin main
+*answer: rejected ...
+
+git push origin main --force //replaces remote repo
+git status
